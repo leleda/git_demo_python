@@ -1,4 +1,5 @@
 -- 常用git命令整理
+git status
 
 git config --global user.name “leleda”
 
